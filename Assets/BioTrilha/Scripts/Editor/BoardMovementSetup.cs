@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using BioTrilha.Board;
+using BioTrilha.Cards;
 using BioTrilha.Game;
 using BioTrilha.Pawns;
 using BioTrilha.UI;
@@ -27,6 +28,32 @@ namespace BioTrilha.EditorTools
             public readonly float x, z;
             public Row(HouseType type, float x, float z) { this.type = type; this.x = x; this.z = z; }
         }
+
+        // Mesa (cartas, dinheiro, dado e botão), medida na imagem de referência Screenshots/Tabuleiro teste.png
+        // (1904x952, o tabuleiro inteiro): mundo x = px * k - 10,24 e z = 5,12 - py * k.
+        private const float RefToWorld = 20.48f / 1904f;
+        private static Vector3 FromRef(float px, float py, float y) => new Vector3(px * RefToWorld - 10.24f, y, 5.12f - py * RefToWorld);
+
+        private const float TableHeight = 0.005f;      // logo acima da arte do tabuleiro
+        private const float BanknoteWidth = 228f;      // px na referência
+        private const float CardWidth = 125f;          // px na referência
+
+        private static readonly (string sprite, float px, float py)[] Banknotes =
+        {
+            ("Nota_100000", 196f, 563f), ("Nota_50000", 431f, 563f),
+            ("Nota_10000", 196f, 686f), ("Nota_5000", 431f, 686f),
+        };
+
+        // Centros dos montes: Produto (verde), Ação (azul), Sorte ou Revés (laranja), Questões (amarela).
+        private static readonly float[] DeckX = { 1207.5f, 1356.5f, 1504.5f, 1653.5f };
+        private const float DeckY = 712f;
+
+        // Espaço livre entre o dinheiro e o FIM: o dado em cima, o botão logo abaixo.
+        private static readonly Vector2 DiceRef = new Vector2(712f, 690f);
+        private static readonly Vector2 RollButtonRef = new Vector2(712f, 830f);
+
+        private const string ArtRoot = "Assets/BioTrilha/Art/2D/";
+        private const string CardDataRoot = "Assets/BioTrilha/SciptableObjects/Cards/";
 
         public const int ExpectedHouseCount = 73; // INÍCIO + 71 casas + FIM
 
@@ -136,11 +163,16 @@ namespace BioTrilha.EditorTools
             path.SetHouses(BuildHouses());
             EditorUtility.SetDirty(path);
 
-            // Dado
+            // Dado: no espaço livre entre o dinheiro e o FIM, fora das áreas de cartas e de dinheiro
             var diceView = GetOrAdd<DiceView>(dice);
+            Undo.RecordObject(dice.transform, "Posição do dado");
+            dice.transform.position = FromRef(DiceRef.x, DiceRef.y, dice.transform.position.y);
+
+            // Mesa: cartas e dinheiro sobre o tabuleiro
+            var anchor = BuildTable();
 
             // Interface
-            var hud = BuildHud();
+            var hud = BuildHud(anchor);
 
             // TurnManager
             var tmGo = GameObject.Find("TurnManager");
@@ -181,7 +213,82 @@ namespace BioTrilha.EditorTools
             Debug.Log($"BioTrilha: trilha com {path.Count} casas (0 = INÍCIO, {path.FinishIndex} = FIM); peões, dado, interface e TurnManager configurados.");
         }
 
-        private static TurnHud BuildHud()
+        /// <summary>Monta (ou refaz) o objeto "Mesa" e devolve a âncora do botão de lançar o dado.</summary>
+        private static Transform BuildTable()
+        {
+            var old = GameObject.Find("Mesa");
+            if (old != null) Undo.DestroyObjectImmediate(old);
+
+            var table = new GameObject("Mesa");
+            Undo.RegisterCreatedObjectUndo(table, "Mesa");
+
+            var money = new GameObject("Dinheiro").transform;
+            money.SetParent(table.transform, false);
+            foreach (var (sprite, px, py) in Banknotes)
+                NewTableSprite(sprite, money, LoadSprite(ArtRoot + "Banknotes/" + sprite + ".png"), px, py, BanknoteWidth);
+
+            var products = LoadAll<ProductCardData>(CardDataRoot + "Products");
+            var actions = LoadAll<ActionCardData>(CardDataRoot + "Actions");
+
+            var decks = new GameObject("Baralhos").transform;
+            decks.SetParent(table.transform, false);
+            var productTop = NewTableSprite("Monte_Produto", decks, products.Length > 0 ? products[0].frontSprite : null, DeckX[0], DeckY, CardWidth);
+            var actionTop = NewTableSprite("Monte_Acao", decks, actions.Length > 0 ? actions[0].frontSprite : null, DeckX[1], DeckY, CardWidth);
+            NewTableSprite("Monte_SorteOuReves", decks, LoadSprite(ArtRoot + "Cards/LuckSetback/Back/SorteOuReves_Back.png"), DeckX[2], DeckY, CardWidth);
+            NewTableSprite("Monte_Questoes", decks, LoadSprite(ArtRoot + "Cards/Questions/Back/Questoes_Back.png"), DeckX[3], DeckY, CardWidth);
+
+            var display = table.AddComponent<BoardTableDisplay>();
+            var so = new SerializedObject(display);
+            so.FindProperty("productDeckTop").objectReferenceValue = productTop;
+            so.FindProperty("actionDeckTop").objectReferenceValue = actionTop;
+            SetArray(so.FindProperty("productCards"), products);
+            SetArray(so.FindProperty("actionCards"), actions);
+            so.ApplyModifiedProperties();
+
+            var anchor = new GameObject("BotaoDadoAncora").transform;
+            anchor.SetParent(table.transform, false);
+            anchor.position = FromRef(RollButtonRef.x, RollButtonRef.y, 0f);
+            return anchor;
+        }
+
+        private static SpriteRenderer NewTableSprite(string name, Transform parent, Sprite sprite, float px, float py, float widthRef)
+        {
+            var go = new GameObject(name);
+            go.transform.SetParent(parent, false);
+            go.transform.position = FromRef(px, py, TableHeight);
+            go.transform.rotation = Quaternion.Euler(90f, 0f, 0f); // deitado no tabuleiro, como a arte
+            var sr = go.AddComponent<SpriteRenderer>();
+            sr.sprite = sprite;
+            sr.sortingOrder = 1;
+            if (sprite != null)
+            {
+                float scale = widthRef * RefToWorld / sprite.bounds.size.x;
+                go.transform.localScale = new Vector3(scale, scale, 1f);
+            }
+            else Debug.LogError($"BioTrilha: imagem não encontrada para '{name}'.");
+            return sr;
+        }
+
+        private static Sprite LoadSprite(string path) => AssetDatabase.LoadAssetAtPath<Sprite>(path);
+
+        private static T[] LoadAll<T>(string folder) where T : Object
+        {
+            var list = new List<T>();
+            foreach (var guid in AssetDatabase.FindAssets("t:" + typeof(T).Name, new[] { folder }))
+            {
+                var asset = AssetDatabase.LoadAssetAtPath<T>(AssetDatabase.GUIDToAssetPath(guid));
+                if (asset != null) list.Add(asset);
+            }
+            return list.ToArray();
+        }
+
+        private static void SetArray(SerializedProperty prop, Object[] items)
+        {
+            prop.arraySize = items.Length;
+            for (int i = 0; i < items.Length; i++) prop.GetArrayElementAtIndex(i).objectReferenceValue = items[i];
+        }
+
+        private static TurnHud BuildHud(Transform rollButtonAnchor)
         {
             if (Object.FindObjectOfType<EventSystem>() == null)
             {
@@ -217,16 +324,17 @@ namespace BioTrilha.EditorTools
             status.alignment = TextAnchor.MiddleCenter;
             status.text = "BioTrilha";
 
-            // Botão "Lançar dado" no canto inferior direito
+            // Botão "Lançar dado": acompanha a âncora no tabuleiro (logo abaixo do dado),
+            // longe dos espaços das cartas e do dinheiro
             var btnGo = NewUi("RollButton", canvasGo.transform);
             var brt = btnGo.GetComponent<RectTransform>();
-            brt.anchorMin = new Vector2(1f, 0f); brt.anchorMax = new Vector2(1f, 0f); brt.pivot = new Vector2(1f, 0f);
-            brt.anchoredPosition = new Vector2(-40, 40); brt.sizeDelta = new Vector2(560, 150);
+            brt.anchorMin = new Vector2(0.5f, 0f); brt.anchorMax = new Vector2(0.5f, 0f); brt.pivot = new Vector2(0.5f, 0.5f);
+            brt.anchoredPosition = new Vector2(0, 80); brt.sizeDelta = new Vector2(280, 96);
             var img = btnGo.AddComponent<Image>(); img.color = new Color(1f, 0.8f, 0.02f);
             var button = btnGo.AddComponent<Button>(); button.targetGraphic = img;
             var label = NewUi("Label", btnGo.transform).AddComponent<Text>();
             Stretch(label.rectTransform, 10);
-            label.font = font; label.fontSize = 44; label.fontStyle = FontStyle.Bold;
+            label.font = font; label.fontSize = 38; label.fontStyle = FontStyle.Bold;
             label.color = new Color(0.04f, 0.27f, 0.1f); label.alignment = TextAnchor.MiddleCenter;
             label.text = "Lançar dado";
 
@@ -235,6 +343,7 @@ namespace BioTrilha.EditorTools
             so.FindProperty("statusText").objectReferenceValue = status;
             so.FindProperty("rollButton").objectReferenceValue = button;
             so.FindProperty("rollButtonLabel").objectReferenceValue = label;
+            so.FindProperty("rollButtonAnchor").objectReferenceValue = rollButtonAnchor;
             so.ApplyModifiedProperties();
             return hud;
         }

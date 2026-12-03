@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using BioTrilha.Board;
 
 namespace BioTrilha.Game
 {
@@ -31,6 +32,17 @@ namespace BioTrilha.Game
                 if (!players[candidate].ReachedFinish) return candidate;
             }
             return -1;
+        }
+
+        /// <summary>
+        /// Nível (estrelas) da carta recebida ao parar em <paramref name="house"/>.
+        /// Nas casas verde e azul é o próprio número do dado do movimento (6 = escolha livre);
+        /// nas outras casas é 0. Exceções vêm de cartas com mecânica própria, não desta regra.
+        /// </summary>
+        public static int CardLevel(HouseType house, int movementRoll)
+        {
+            if (movementRoll < 1 || movementRoll > 6) throw new ArgumentOutOfRangeException(nameof(movementRoll));
+            return house.GivesLeveledCard() ? movementRoll : 0;
         }
 
         public static bool AllFinished(IReadOnlyList<PlayerState> players) => players.All(p => p.ReachedFinish);

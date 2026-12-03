@@ -32,8 +32,8 @@ namespace BioTrilha.Game
         [SerializeField] private float pauseAfterRoll = 0.4f;
 
         /// <summary>
-        /// Disparado quando o peão para numa casa. O inteiro é o nível sorteado nas casas verde e azul
-        /// (1 a 6, sendo 6 = escolha livre) e 0 nas outras.
+        /// Disparado quando o peão para numa casa. O inteiro é o nível da carta nas casas verde e azul,
+        /// igual ao número do dado que levou o peão até ali (1 a 6, sendo 6 = escolha livre), e 0 nas outras.
         /// </summary>
         public event Action<PlayerState, BoardHouse, int> HouseLanded;
 
@@ -91,7 +91,7 @@ namespace BioTrilha.Game
                 foreach (int p in rollers)
                 {
                     hud.SetStatus("Quem começa? Maior número no dado.\n" + log);
-                    yield return hud.WaitForPress($"{players[p].Name}: lançar dado");
+                    yield return hud.WaitForPress("Lançar dado");
                     int value = roller.Roll();
                     yield return dice.Roll(value);
                     values.Add(value);
@@ -134,28 +134,22 @@ namespace BioTrilha.Game
             if (boardCamera != null) boardCamera.ShowOverview();
 
             var house = path.Get(target);
-            int level = 0;
+            int level = TurnRules.CardLevel(house.type, steps);
             if (house.type == HouseType.Finish)
             {
                 player.ReachedFinish = true;
                 hud.SetStatus($"{player.Name} chegou ao FIM!");
-                yield return new WaitForSeconds(1.2f);
             }
-            else if (house.type.RollsForLevel())
+            else if (level > 0)
             {
-                hud.SetStatus($"{player.Name} parou na casa {target}: {house.type.DisplayName()}.\nLance o dado para o nível da carta.");
-                yield return hud.WaitForPress("Lançar dado (nível)");
-                level = roller.Roll();
-                yield return dice.Roll(level);
-                string levelText = level == 6 ? "6: escolha livre" : $"nível {level}★";
+                string levelText = level == 6 ? "6: escolha livre" : $"carta de nível {level}★";
                 hud.SetStatus($"{player.Name} parou na casa {target}: {house.type.DisplayName()} — {levelText}.");
-                yield return new WaitForSeconds(1.2f);
             }
             else
             {
                 hud.SetStatus($"{player.Name} parou na casa {target}: {house.type.DisplayName()}.");
-                yield return new WaitForSeconds(1.2f);
             }
+            yield return new WaitForSeconds(1.2f);
 
             HouseLanded?.Invoke(player, house, level);
         }

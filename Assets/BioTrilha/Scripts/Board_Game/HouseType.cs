@@ -32,8 +32,11 @@ namespace BioTrilha.Board
             }
         }
 
-        /// <summary>Casas verde e azul: o jogador lança o dado de novo para o nível da carta.</summary>
-        public static bool RollsForLevel(this HouseType type)
+        /// <summary>
+        /// Casas verde e azul: dão uma carta cujo nível (estrelas) é o número tirado no dado
+        /// que levou o peão até a casa (não se lança o dado de novo).
+        /// </summary>
+        public static bool GivesLeveledCard(this HouseType type)
         {
             return type == HouseType.Product || type == HouseType.Action;
         }

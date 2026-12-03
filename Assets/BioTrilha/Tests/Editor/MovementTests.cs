@@ -28,6 +28,20 @@ namespace BioTrilha.Tests
         }
 
         [Test]
+        public void Nivel_da_carta_e_o_dado_do_movimento_nas_casas_verde_e_azul()
+        {
+            for (int roll = 1; roll <= 6; roll++)
+            {
+                Assert.AreEqual(roll, TurnRules.CardLevel(HouseType.Product, roll));
+                Assert.AreEqual(roll, TurnRules.CardLevel(HouseType.Action, roll));
+                Assert.AreEqual(0, TurnRules.CardLevel(HouseType.Question, roll));
+                Assert.AreEqual(0, TurnRules.CardLevel(HouseType.LuckSetback, roll));
+                Assert.AreEqual(0, TurnRules.CardLevel(HouseType.Negotiation, roll));
+                Assert.AreEqual(0, TurnRules.CardLevel(HouseType.Finish, roll));
+            }
+        }
+
+        [Test]
         public void Proximo_jogador_segue_a_ordem_e_pula_quem_chegou_ao_FIM()
         {
             var players = new List<PlayerState> { new PlayerState("A", ""), new PlayerState("B", ""), new PlayerState("C", "") };
