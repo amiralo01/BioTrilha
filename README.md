@@ -235,7 +235,7 @@ O jogo conta com um conjunto rico de componentes físicos e digitais:
 <div align="center">
 <img src="Assets/Screenshots/estado-atual-tabuleiro.png" alt="Protótipo atual do tabuleiro na Game View do Unity" width="800"/>
 <br/>
-<sub>Protótipo atual do tabuleiro (Game View do Unity, modo paisagem, câmera com o tabuleiro inteiro): trilha com casas coloridas, INÍCIO, FIM, Penitenciária, o dado e os três peões sobre o tabuleiro</sub>
+<sub>Protótipo atual do tabuleiro (Game View do Unity, modo paisagem, câmera com o tabuleiro inteiro): trilha com casas coloridas, INÍCIO, FIM, Penitenciária, os três peões, o dado com o botão "Lançar dado", as cédulas no espaço do dinheiro e os montes de cartas (Produto e Ação com uma carta aleatória por cima)</sub>
 <br/><br/>
 <img src="Assets/Screenshots/peoes-no-tabuleiro.png" alt="Os três peões 3D sobre o tabuleiro" width="800"/>
 <br/>
@@ -266,7 +266,8 @@ O jogo conta com um conjunto rico de componentes físicos e digitais:
 - [x] Cena de protótipo do tabuleiro (`SampleScene`): tabuleiro, dado e peões
 - [ ] Implementação da lógica do jogo (scripts C#)
 - [x] Trilha do tabuleiro (71 casas + INÍCIO e FIM, lidas da arte do tabuleiro), lançamento do dado e movimento do peão casa a casa
-- [x] Protótipo do turno: quem começa (maior número, empate lança de novo), ordem dos turnos, parada no FIM, novo lançamento do nível da carta nas casas verde e azul
+- [x] Protótipo do turno: quem começa (maior número, empate lança de novo), ordem dos turnos, parada no FIM, nível da carta nas casas verde e azul igual ao número do dado do movimento
+- [x] Mesa no tabuleiro: cédulas no espaço do dinheiro e montes de cartas (Produto e Ação com uma carta aleatória por cima) no espaço das cartas
 - [ ] Entrega das cartas conforme a cor da casa (próxima etapa)
 - [x] Dados das cartas de Ação, de Sorte ou Revés, de Questões e de Produto (ScriptableObjects) e prefabs de UI das cartas
 - [ ] Sistema de cartas e mecânica de baralho
