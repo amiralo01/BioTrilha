@@ -58,7 +58,7 @@ The game features a rich set of physical and digital components:
 <br/><br/>
 <img src="Assets/Screenshots/cartas-do-jogo.png" alt="One card of each type, front and back" width="800"/>
 <br/>
-<sub>One card of each type, front and back: Action, Luck or Setback, Question and Bioeconomic Product</sub>
+<sub>One card of each type, front and back, after the text review: Action, Luck or Setback, Question and Bioeconomic Product</sub>
 </div>
 
 ---
@@ -75,6 +75,7 @@ The game features a rich set of physical and digital components:
 - [x] Question card artwork (47 cards and a shared back, transparent PNG)
 - [x] Product card artwork (75 cards, front and back, transparent PNG; each product has a category ID from 1 to 11)
 - [x] Banknote artwork (5.000, 10.000, 50.000 and 100.000, transparent PNG)
+- [x] Card text review: Portuguese fixes on the Product, Action and Luck or Setback cards; Product descriptions now left-aligned (artwork re-exported from Canva, Product titles and descriptions synced in the data)
 - [x] Unity project initialized with Android mobile configuration
 - [x] Project folder structure organized
 - [x] Scene folders organized: Main Menu, Standard Game, Tutorial (scenes still to be built)
@@ -243,7 +244,7 @@ O jogo conta com um conjunto rico de componentes físicos e digitais:
 <br/><br/>
 <img src="Assets/Screenshots/cartas-do-jogo.png" alt="Uma carta de cada tipo, frente e verso" width="800"/>
 <br/>
-<sub>Uma carta de cada tipo, frente e verso: Ação, Sorte ou Revés, Questões e Produto Bioeconômico</sub>
+<sub>Uma carta de cada tipo, frente e verso, já com a revisão de texto: Ação, Sorte ou Revés, Questões e Produto Bioeconômico</sub>
 </div>
 
 ---
@@ -260,6 +261,7 @@ O jogo conta com um conjunto rico de componentes físicos e digitais:
 - [x] Arte das cartas de Questões (47 cartas e um verso comum, PNG transparente)
 - [x] Arte das cartas de Produto (75 cartas, frente e verso, PNG transparente; cada produto tem um ID de categoria de 1 a 11)
 - [x] Arte das cédulas (5.000, 10.000, 50.000 e 100.000, PNG transparente)
+- [x] Revisão de texto das cartas: correções de português nas cartas de Produto, Ação e Sorte ou Revés; descrições dos Produtos alinhadas à esquerda (arte reexportada do Canva, títulos e descrições dos Produtos atualizados nos dados)
 - [x] Projeto Unity inicializado com configuração mobile Android
 - [x] Estrutura de pastas do projeto organizada
 - [x] Pastas das cenas organizadas: Menu Principal, Jogo Padrão, Tutorial (cenas ainda a construir)
