@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Produto_13_AcafraoDaTerra
   m_EditorClassIdentifier: 
   id: 13
-  displayName: "A\xE7afr\xE3o da Terra"
+  displayName: "A\xE7afr\xE3o-da-Terra"
   stars: 4
   category: 5
   frontSprite: {fileID: 21300000, guid: 143bfb1c993199b44a5a02ab2392b394, type: 3}

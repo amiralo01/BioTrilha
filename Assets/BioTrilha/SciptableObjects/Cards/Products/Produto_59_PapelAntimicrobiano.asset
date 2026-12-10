@@ -20,9 +20,9 @@ MonoBehaviour:
   backSprite: {fileID: 21300000, guid: 300441246d0d29b4d9634cd9e8449316, type: 3}
   descriptionText: "O papel antimicrobiano \xE9 um tipo de papel tratado com subst\xE2ncias
     que inibem o crescimento de microrganismos, sendo utilizado em embalagens de
-    alimentos, produtos hospitalares e higiene. Ele \xE9 produzido a partir de celulose
-    combinada com agentes antimicrobianos naturais ou sint\xE9ticos. No Brasil, \xE9
-    amplamente utilizado na ind\xFAstria aliment\xEDcia e na \xE1rea da sa\xFAde,
-    contribuindo para a conserva\xE7\xE3o de produtos e redu\xE7\xE3o de contamina\xE7\xF5es,
-    promovendo seguran\xE7a e sustentabilidade."
+    alimentos, produtos hospitalares e de higiene. Ele \xE9 produzido a partir de
+    celulose combinada com agentes antimicrobianos naturais ou sint\xE9ticos. No
+    Brasil, \xE9 amplamente utilizado na ind\xFAstria aliment\xEDcia e na \xE1rea
+    da sa\xFAde, contribuindo para a conserva\xE7\xE3o de produtos e redu\xE7\xE3o
+    de contamina\xE7\xF5es, promovendo seguran\xE7a e sustentabilidade."
   subproductsText: "Filtros Antimicrobianos\nEmbalagens\nGuardanapos e Toalhas Descart\xE1veis"

@@ -18,9 +18,9 @@ MonoBehaviour:
   category: 5
   frontSprite: {fileID: 21300000, guid: 44440eab5ceae3e4d94478b7c61942ff, type: 3}
   backSprite: {fileID: 21300000, guid: 5352dba417d921140bedb06f6da1e43a, type: 3}
-  descriptionText: "A Moringa \xE9 uma planta tropical cujas folhas, sementes e ra\xEDzes
+  descriptionText: "A moringa \xE9 uma planta tropical cujas folhas, sementes e ra\xEDzes
     s\xE3o consumidas por suas propriedades nutricionais e medicinais. Ela \xE9 cultivada
-    principalmente no Nordeste do Brasil e outras regi\xF5es tropicais. Sua import\xE2ncia
+    principalmente no Nordeste do Brasil e em outras regi\xF5es tropicais. Sua import\xE2ncia
     na bioeconomia est\xE1 na produ\xE7\xE3o sustent\xE1vel de alimentos, suplementos
     naturais e cosm\xE9ticos, contribuindo para a sa\xFAde e gera\xE7\xE3o de emprego."
   subproductsText: "Ch\xE1 de Moringa\nSabonetes e Cremes\nRaiz de Moringa\n\xD3leo

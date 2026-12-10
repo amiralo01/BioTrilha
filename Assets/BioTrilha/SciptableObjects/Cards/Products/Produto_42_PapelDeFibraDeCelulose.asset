@@ -18,7 +18,7 @@ MonoBehaviour:
   category: 7
   frontSprite: {fileID: 21300000, guid: 14b5142b39b418b4490863dd1183d0bf, type: 3}
   backSprite: {fileID: 21300000, guid: 8b33b2bde5c2ab147b0b08bb7e41448a, type: 3}
-  descriptionText: "O Papel de Fibra de Celulose \xE9 um material feito a partir
+  descriptionText: "O papel de fibra de celulose \xE9 um material feito a partir
     das fibras de celulose extra\xEDdas de madeira ou outras fontes vegetais, como
     bambu e res\xEDduos agr\xEDcolas. Ele \xE9 produzido por meio do cozimento da
     mat\xE9ria-prima, seguido de branqueamento e prensagem para formar folhas. No

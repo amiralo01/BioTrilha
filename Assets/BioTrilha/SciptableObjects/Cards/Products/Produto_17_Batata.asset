@@ -18,11 +18,11 @@ MonoBehaviour:
   category: 4
   frontSprite: {fileID: 21300000, guid: af12130be496e7543823604552c438d6, type: 3}
   backSprite: {fileID: 21300000, guid: 048328ca24eb02d4baa98a8eda221954, type: 3}
-  descriptionText: "\xC9 um tub\xE9rculo cultivado principalmente nas regi\xF5es
+  descriptionText: "A batata \xE9 um tub\xE9rculo cultivado principalmente nas regi\xF5es
     Sul e Sudeste do Brasil, com destaque para Minas Gerais e Paran\xE1. Obtida atrav\xE9s
     de plantio de mudas ou sementes, \xE9 uma fonte importante de carboidratos e
     base alimentar em diversos pratos. Na bioeconomia, \xE9 valorizada por seu uso
-    diversificado na alimenta\xE7\xE3o e ind\xFAstria, al\xE9m de ser mat\xE9ria-prima
+    diversificado na alimenta\xE7\xE3o e na ind\xFAstria, al\xE9m de ser mat\xE9ria-prima
     para produtos como amido e biopl\xE1sticos."
   subproductsText: "F\xE9cula de Batata\nBatata Palha\nPur\xEA Desidratado\nBiopl\xE1stico
     de Amido"

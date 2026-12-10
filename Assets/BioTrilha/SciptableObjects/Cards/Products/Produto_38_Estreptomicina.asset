@@ -20,7 +20,7 @@ MonoBehaviour:
   backSprite: {fileID: 21300000, guid: 673cd5eb91fb7bf4f85004cafee5ac6f, type: 3}
   descriptionText: "A estreptomicina \xE9 um antibi\xF3tico produzido pela bact\xE9ria
     Streptomyces griseus, usado principalmente no tratamento de tuberculose e infec\xE7\xF5es
-    bacterianas. No Brasil, \xE9 amplamente utilizado no setor de sa\xFAde e tamb\xE9m
+    bacterianas. No Brasil, \xE9 amplamente utilizada no setor de sa\xFAde e tamb\xE9m
     na agricultura, para controle de doen\xE7as em plantas. Sua import\xE2ncia na
     bioeconomia est\xE1 na produ\xE7\xE3o de medicamentos essenciais, mas deve ser
     usada com cautela devido ao risco de resist\xEAncia bacteriana."

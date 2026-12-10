@@ -19,9 +19,9 @@ MonoBehaviour:
   frontSprite: {fileID: 21300000, guid: e46b95e596da94f4481560b21223587c, type: 3}
   backSprite: {fileID: 21300000, guid: cf886bd8e9ae0a540bdb46a34b68669f, type: 3}
   descriptionText: "O \xF3leo de argan \xE9 extra\xEDdo das sementes da \xE1rvore
-    de argan, que cresce principalmente no Marrocos, mas tamb\xE9m pode ser encontrado
+    de argan, que cresce principalmente no Marrocos, mas tamb\xE9m pode ser encontrada
     em algumas regi\xF5es do Brasil. Ele \xE9 bastante utilizado em cosm\xE9ticos,
-    produtos de cuidados com a pele e cabelo, devido \xE0s suas propriedades hidratantes
+    produtos de cuidados com a pele e o cabelo, devido \xE0s suas propriedades hidratantes
     e antioxidantes. Na bioeconomia, o \xF3leo de argan \xE9 importante porque gera
     renda para comunidades locais, contribuindo para a preserva\xE7\xE3o ambiental
     e a sustentabilidade."

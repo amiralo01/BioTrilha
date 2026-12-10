@@ -19,7 +19,7 @@ MonoBehaviour:
   frontSprite: {fileID: 21300000, guid: 3b48b4c36acfdef42bdf39533c69d17d, type: 3}
   backSprite: {fileID: 21300000, guid: a6b9bb3d84e629d4f921a3701804041b, type: 3}
   descriptionText: "A camomila \xE9 uma planta medicinal conhecida por suas propriedades
-    calmantes e anti- inflamat\xF3rias. \xC9 cultivada em regi\xF5es de clima temperado
+    calmantes e anti-inflamat\xF3rias. \xC9 cultivada em regi\xF5es de clima temperado
     no Brasil, com destaque para os estados do Sul e Sudeste. Na bioeconomia, ela
     \xE9 importante por ser utilizada na fabrica\xE7\xE3o de ch\xE1s, cosm\xE9ticos
     e produtos farmac\xEAuticos naturais, promovendo o uso sustent\xE1vel de recursos

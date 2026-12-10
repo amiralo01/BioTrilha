@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Produto_37_TrichodermaHarzianum
   m_EditorClassIdentifier: 
   id: 37
-  displayName: Trichoderma Harzianum
+  displayName: Trichoderma harzianum
   stars: 5
   category: 11
   frontSprite: {fileID: 21300000, guid: a0f4e9e2a316b0145ba5f36c92e1da3f, type: 3}

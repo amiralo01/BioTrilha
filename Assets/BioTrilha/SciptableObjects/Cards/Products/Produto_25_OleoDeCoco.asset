@@ -18,9 +18,9 @@ MonoBehaviour:
   category: 6
   frontSprite: {fileID: 21300000, guid: f514278bf3d763f4593c6bc8b6598547, type: 3}
   backSprite: {fileID: 21300000, guid: 8c94f40b43d32f24b8a8a58b7414e6e7, type: 3}
-  descriptionText: "O \xD3leo de Coco \xE9 extra\xEDdo da polpa do coco, geralmente
+  descriptionText: "O \xF3leo de coco \xE9 extra\xEDdo da polpa do coco, geralmente
     por prensagem a frio ou aquecimento. Ele \xE9 bastante utilizado em diversas
-    regi\xF5es do Brasil, especialmente no nordeste, em alimentos, cosm\xE9ticos
+    regi\xF5es do Brasil, especialmente no Nordeste, em alimentos, cosm\xE9ticos
     e produtos de higiene. Na bioeconomia, \xE9 valorizado por ser um produto renov\xE1vel,
     com benef\xEDcios para a sa\xFAde e para a ind\xFAstria de cosm\xE9ticos, mas
     sua produ\xE7\xE3o tamb\xE9m exige cuidados devido aos impactos ambientais associados."

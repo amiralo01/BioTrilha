@@ -57,7 +57,7 @@ Bebidas"),
 Alimentos
 Borra de biodiesel"),
             new Row(3, "Bioplasticos", @"Bioplásticos", 4, ProductCategory.ProdutosQuimicosBiologicos,
-                @"Os bioplásticos são materiais produzidos a partir de fontes renováveis, como amido de milho, cana-de-açúcar ou óleos vegetais, em vez de petróleo. Eles podem ser obtidos por meio de processos biotecnológicos, como fermentação e polimerização. No Brasil, eles são especialmente importantes nas indústrias agrícolas e embalagens sustentáveis. Na bioeconomia, os bioplásticos ajudam a reduzir a dependência de combustíveis fósseis, diminuindo a pegada de carbono e promovendo um ciclo de vida mais sustentável.",
+                @"Os bioplásticos são materiais produzidos a partir de fontes renováveis, como amido de milho, cana-de-açúcar ou óleos vegetais, em vez de petróleo. Eles podem ser obtidos por meio de processos biotecnológicos, como fermentação e polimerização. No Brasil, eles são especialmente importantes nas indústrias agrícolas e de embalagens sustentáveis. Na bioeconomia, os bioplásticos ajudam a reduzir a dependência de combustíveis fósseis, diminuindo a pegada de carbono e promovendo um ciclo de vida mais sustentável.",
                 @"Sacolas compostáveis
 Embalagens biodegradáveis
 Filmes plásticos"),
@@ -78,7 +78,7 @@ Papel e celulose"),
 Esponjas industriais
 Esponjas de banho"),
             new Row(7, "Camomila", @"Camomila", 4, ProductCategory.FarmaceuticosESaude,
-                @"A camomila é uma planta medicinal conhecida por suas propriedades calmantes e anti- inflamatórias. É cultivada em regiões de clima temperado no Brasil, com destaque para os estados do Sul e Sudeste. Na bioeconomia, ela é importante por ser utilizada na fabricação de chás, cosméticos e produtos farmacêuticos naturais, promovendo o uso sustentável de recursos naturais. Seus benefícios incluem o baixo impacto ambiental e o incentivo à produção orgânica.",
+                @"A camomila é uma planta medicinal conhecida por suas propriedades calmantes e anti-inflamatórias. É cultivada em regiões de clima temperado no Brasil, com destaque para os estados do Sul e Sudeste. Na bioeconomia, ela é importante por ser utilizada na fabricação de chás, cosméticos e produtos farmacêuticos naturais, promovendo o uso sustentável de recursos naturais. Seus benefícios incluem o baixo impacto ambiental e o incentivo à produção orgânica.",
                 @"Chá de camomila
 Produtos fitoterápicos
 Cremes cosméticos
@@ -89,7 +89,7 @@ Loções calmantes"),
 Polpa de maracujá
 Extrato de maracujá
 Óleo de semente"),
-            new Row(9, "EtanolDaCanaDeAcucar", @"Etanol da Cana de Açúcar", 4, ProductCategory.Biocombustiveis,
+            new Row(9, "EtanolDaCanaDeAcucar", @"Etanol de Cana-de-Açúcar", 4, ProductCategory.Biocombustiveis,
                 @"O etanol de cana-de-açúcar é um produto da bioeconomia devido à sua origem renovável, derivada da cana-de-açúcar. Esse biocombustível sustentável contribui para a redução das emissões de gases de efeito estufa, promovendo a transição para fontes de energia mais limpas. Além disso, a produção de etanol gera oportunidades econômicas, impulsionando o setor agrícola e proporcionando alternativas energéticas viáveis.",
                 @"Bebidas Alcoólicas
 Biocombustíveis
@@ -114,7 +114,7 @@ Vinhaça"),
 Manteiga de cacau
 Pó de cacau
 Licor de cacau"),
-            new Row(13, "AcafraoDaTerra", @"Açafrão da Terra", 4, ProductCategory.FarmaceuticosESaude,
+            new Row(13, "AcafraoDaTerra", @"Açafrão-da-Terra", 4, ProductCategory.FarmaceuticosESaude,
                 @"O açafrão-da-terra, ou cúrcuma, é uma raiz utilizada como tempero e corante natural, além de possuir propriedades medicinais. Ele é cultivado principalmente em estados como Minas Gerais, Bahia e Pará. Na bioeconomia, o açafrão se destaca por ser uma alternativa sustentável a corantes sintéticos e por promover o desenvolvimento de produtos naturais com valor agregado. Seus benefícios incluem usos na alimentação, na saúde e na indústria cosmética.",
                 @"Pomadas medicinais
 Óleo essencial
@@ -142,7 +142,7 @@ Iogurte
 Manteiga
 Doce de Leite"),
             new Row(17, "Batata", @"Batata", 3, ProductCategory.AlimentosEBebidas,
-                @"É um tubérculo cultivado principalmente nas regiões Sul e Sudeste do Brasil, com destaque para Minas Gerais e Paraná. Obtida através de plantio de mudas ou sementes, é uma fonte importante de carboidratos e base alimentar em diversos pratos. Na bioeconomia, é valorizada por seu uso diversificado na alimentação e indústria, além de ser matéria-prima para produtos como amido e bioplásticos.",
+                @"A batata é um tubérculo cultivado principalmente nas regiões Sul e Sudeste do Brasil, com destaque para Minas Gerais e Paraná. Obtida através de plantio de mudas ou sementes, é uma fonte importante de carboidratos e base alimentar em diversos pratos. Na bioeconomia, é valorizada por seu uso diversificado na alimentação e na indústria, além de ser matéria-prima para produtos como amido e bioplásticos.",
                 @"Fécula de Batata
 Batata Palha
 Purê Desidratado
@@ -154,7 +154,7 @@ Farinha de Arroz
 Óleo de Arroz
 Sílica da Casca de Arroz"),
             new Row(19, "Cumaru", @"Cumaru", 4, ProductCategory.AlimentosEBebidas,
-                @"O cumaru, também chamado de ""fava tonka"", é uma semente extraída de árvores nativas da Amazônia. Amplamente encontrado no Pará e Amazonas, é utilizado nas indústrias de cosméticos e perfumaria devido ao seu aroma intenso. Na bioeconomia, é valorizado pela exploração sustentável e pelo potencial de promover práticas agroflorestais, beneficiando comunidades locais.",
+                @"O cumaru, também chamado de ""fava tonka"", é uma semente extraída de árvores nativas da Amazônia. Amplamente encontrado no Pará e no Amazonas, é utilizado nas indústrias de cosméticos e perfumaria devido ao seu aroma intenso. Na bioeconomia, é valorizado pela exploração sustentável e pelo potencial de promover práticas agroflorestais, beneficiando comunidades locais.",
                 @"Extrato aromático
 Sabonetes
 Incensos"),
@@ -185,7 +185,7 @@ Vinhaça de Carvão"),
 Biodiesel
 Lecitina de Soja"),
             new Row(25, "OleoDeCoco", @"Óleo de Coco", 2, ProductCategory.CosmeticosEHigienePessoal,
-                @"O Óleo de Coco é extraído da polpa do coco, geralmente por prensagem a frio ou aquecimento. Ele é bastante utilizado em diversas regiões do Brasil, especialmente no nordeste, em alimentos, cosméticos e produtos de higiene. Na bioeconomia, é valorizado por ser um produto renovável, com benefícios para a saúde e para a indústria de cosméticos, mas sua produção também exige cuidados devido aos impactos ambientais associados.",
+                @"O óleo de coco é extraído da polpa do coco, geralmente por prensagem a frio ou aquecimento. Ele é bastante utilizado em diversas regiões do Brasil, especialmente no Nordeste, em alimentos, cosméticos e produtos de higiene. Na bioeconomia, é valorizado por ser um produto renovável, com benefícios para a saúde e para a indústria de cosméticos, mas sua produção também exige cuidados devido aos impactos ambientais associados.",
                 @"Ácido Caprílico
 Ácido Láurico
 Cocosol"),
@@ -225,7 +225,7 @@ Pó de Alho
 Alho Fermentado
 Extrato de Alho"),
             new Row(32, "Moringa", @"Moringa", 5, ProductCategory.FarmaceuticosESaude,
-                @"A Moringa é uma planta tropical cujas folhas, sementes e raízes são consumidas por suas propriedades nutricionais e medicinais. Ela é cultivada principalmente no Nordeste do Brasil e outras regiões tropicais. Sua importância na bioeconomia está na produção sustentável de alimentos, suplementos naturais e cosméticos, contribuindo para a saúde e geração de emprego.",
+                @"A moringa é uma planta tropical cujas folhas, sementes e raízes são consumidas por suas propriedades nutricionais e medicinais. Ela é cultivada principalmente no Nordeste do Brasil e em outras regiões tropicais. Sua importância na bioeconomia está na produção sustentável de alimentos, suplementos naturais e cosméticos, contribuindo para a saúde e geração de emprego.",
                 @"Chá de Moringa
 Sabonetes e Cremes
 Raiz de Moringa
@@ -248,18 +248,18 @@ Glicerina Vegetal
 Sabonetes
 Energia Elétrica"),
             new Row(36, "Maca", @"Maçã", 4, ProductCategory.AlimentosEBebidas,
-                @"A maçã é uma fruta de clima temperado, cultivada principalmente no sul do Brasil, com destaque para os estados de Santa Catarina e Rio Grande do Sul. Obtida de pomares comerciais, requer manejo agrícola cuidadoso para manter a qualidade. Na bioeconomia, a maçã é importante por gerar subprodutos diversos e promover o agronegócio sustentável quando são usadas práticas de manejo responsáveis, beneficiando a economia e a alimentação saudável.",
+                @"A maçã é uma fruta de clima temperado, cultivada principalmente no Sul do Brasil, com destaque para os estados de Santa Catarina e Rio Grande do Sul. Obtida de pomares comerciais, requer manejo agrícola cuidadoso para manter a qualidade. Na bioeconomia, a maçã é importante por gerar subprodutos diversos e promover o agronegócio sustentável quando são usadas práticas de manejo responsáveis, beneficiando a economia e a alimentação saudável.",
                 @"Polpa de Maçã
 Sidra
 Suco de Maçã
 Vinagre de maçã"),
-            new Row(37, "TrichodermaHarzianum", @"Trichoderma Harzianum", 5, ProductCategory.FertilizantesOrganicosEBiopesticidas,
+            new Row(37, "TrichodermaHarzianum", @"Trichoderma harzianum", 5, ProductCategory.FertilizantesOrganicosEBiopesticidas,
                 @"O Trichoderma harzianum é um fungo benéfico usado como biocontrole contra doenças fúngicas em plantas, sendo amplamente aplicado na agricultura orgânica e sustentável. Ele é facilmente cultivado em substratos agrícolas e é utilizado em diversas regiões do Brasil, principalmente nas culturas de frutas, hortaliças e plantas ornamentais. Sua importância na bioeconomia reside no fato de reduzir o uso de pesticidas químicos, promovendo a saúde do solo e a sustentabilidade agrícola.",
                 @"Biofertilizantes
 Enzimas
 Compostos Antifúngicos"),
             new Row(38, "Estreptomicina", @"Estreptomicina", 1, ProductCategory.FarmaceuticosESaude,
-                @"A estreptomicina é um antibiótico produzido pela bactéria Streptomyces griseus, usado principalmente no tratamento de tuberculose e infecções bacterianas. No Brasil, é amplamente utilizado no setor de saúde e também na agricultura, para controle de doenças em plantas. Sua importância na bioeconomia está na produção de medicamentos essenciais, mas deve ser usada com cautela devido ao risco de resistência bacteriana.",
+                @"A estreptomicina é um antibiótico produzido pela bactéria Streptomyces griseus, usado principalmente no tratamento de tuberculose e infecções bacterianas. No Brasil, é amplamente utilizada no setor de saúde e também na agricultura, para controle de doenças em plantas. Sua importância na bioeconomia está na produção de medicamentos essenciais, mas deve ser usada com cautela devido ao risco de resistência bacteriana.",
                 @"Extratos Biotecnológicos
 Endosporos Bacterianos
 Resíduos Orgânicos de Fermentação"),
@@ -276,12 +276,12 @@ Molho de Tomate
 Sucos e Bebidas
 Pó de Tomate"),
             new Row(41, "OvosDeGalinha", @"Ovos de Galinha", 4, ProductCategory.AlimentosEBebidas,
-                @"O ovo de galinha é um alimento rico em proteínas, produzido a partir da criação de galinhas poedeiras. Ele é obtido em granjas, desde criações familiares até grandes sistemas intensivos. No Brasil, é amplamente consumido em todo o território, destaque para estados como São Paulo, Minas Gerais e Paraná. Na bioeconomia, é valioso como fonte acessível de nutrientes, com baixo custo de produção e potencial para aproveitamento integral, incluindo sua casca como fertilizante natural.",
+                @"O ovo de galinha é um alimento rico em proteínas, produzido a partir da criação de galinhas poedeiras. Ele é obtido em granjas, desde criações familiares até grandes sistemas intensivos. No Brasil, é amplamente consumido em todo o território, com destaque para estados como São Paulo, Minas Gerais e Paraná. Na bioeconomia, é valioso como fonte acessível de nutrientes, com baixo custo de produção e potencial para aproveitamento integral, incluindo sua casca como fertilizante natural.",
                 @"Proteínas de Ovo
 Albumina em Pó
 Óleo de Gema de Ovo"),
             new Row(42, "PapelDeFibraDeCelulose", @"Papel de Fibra de Celulose", 4, ProductCategory.PapelECelulose,
-                @"O Papel de Fibra de Celulose é um material feito a partir das fibras de celulose extraídas de madeira ou outras fontes vegetais, como bambu e resíduos agrícolas. Ele é produzido por meio do cozimento da matéria-prima, seguido de branqueamento e prensagem para formar folhas. No Brasil, é amplamente utilizado na indústria de papel e embalagens sustentáveis, sendo importante para a bioeconomia por substituir plásticos e promover a reciclagem, além de ser biodegradável e renovável.",
+                @"O papel de fibra de celulose é um material feito a partir das fibras de celulose extraídas de madeira ou outras fontes vegetais, como bambu e resíduos agrícolas. Ele é produzido por meio do cozimento da matéria-prima, seguido de branqueamento e prensagem para formar folhas. No Brasil, é amplamente utilizado na indústria de papel e embalagens sustentáveis, sendo importante para a bioeconomia por substituir plásticos e promover a reciclagem, além de ser biodegradável e renovável.",
                 @"Papel Higiênico
 Papel Kraft
 Papel Jornal
@@ -318,13 +318,13 @@ Sabonetes de Lavanda"),
 Cremes e Loções
 Óleo Essencial de Hortelã-Pimenta"),
             new Row(49, "OleoDeArgan", @"Óleo de Argan", 4, ProductCategory.CosmeticosEHigienePessoal,
-                @"O óleo de argan é extraído das sementes da árvore de argan, que cresce principalmente no Marrocos, mas também pode ser encontrado em algumas regiões do Brasil. Ele é bastante utilizado em cosméticos, produtos de cuidados com a pele e cabelo, devido às suas propriedades hidratantes e antioxidantes. Na bioeconomia, o óleo de argan é importante porque gera renda para comunidades locais, contribuindo para a preservação ambiental e a sustentabilidade.",
+                @"O óleo de argan é extraído das sementes da árvore de argan, que cresce principalmente no Marrocos, mas também pode ser encontrada em algumas regiões do Brasil. Ele é bastante utilizado em cosméticos, produtos de cuidados com a pele e o cabelo, devido às suas propriedades hidratantes e antioxidantes. Na bioeconomia, o óleo de argan é importante porque gera renda para comunidades locais, contribuindo para a preservação ambiental e a sustentabilidade.",
                 @"Creme Hidratante
 Sabonetes Naturais
 Sérum Capilar de Argan
 Shampoo e Condicionador"),
             new Row(50, "Alface", @"Alface", 4, ProductCategory.AlimentosEBebidas,
-                @"A alface é uma hortaliça folhosa cultivada principalmente em solos férteis ou sistemas hidropônicos. Ele é amplamente produzido no Sudeste, Sul e Nordeste do Brasil, sendo essencial na alimentação por sua leveza e valor nutricional. Na bioeconomia, destaca-se pela alta produtividade, rápido ciclo de crescimento e possibilidade de cultivo sustentável com baixo impacto ambiental. Seu cultivo pode ser otimizado em estufas e fazendas verticais, reduzindo o uso de água e defensivos agrícolas.",
+                @"A alface é uma hortaliça folhosa cultivada principalmente em solos férteis ou sistemas hidropônicos. Ela é amplamente produzida no Sudeste, Sul e Nordeste do Brasil, sendo essencial na alimentação por sua leveza e valor nutricional. Na bioeconomia, destaca-se pela alta produtividade, rápido ciclo de crescimento e possibilidade de cultivo sustentável com baixo impacto ambiental. Seu cultivo pode ser otimizado em estufas e fazendas verticais, reduzindo o uso de água e defensivos agrícolas.",
                 @"Óleo Essencial de Alface
 Ração para Animais
 Extrato de Alface"),
@@ -345,7 +345,7 @@ Casca Compostada"),
 Rolhas de Cortiça
 Mantas Isolantes de Cortiça"),
             new Row(54, "CarneSuina", @"Carne Suína", 2, ProductCategory.AlimentosEBebidas,
-                @"A carne suína é obtida da criação de porcos, praticada tanto em sistemas intensivos quanto em produções familiares, sendo bastante utilizada nas regiões Centro- Oeste e Sul do Brasil. Na bioeconomia, ela se destaca pela alta produtividade e eficiência na conversão alimentar, gerando subprodutos valiosos para ração animal e outras indústrias. Seus benefícios incluem o fornecimento de proteína de alta qualidade a um custo acessível, embora a sustentabilidade dependa de práticas de manejo responsáveis para minimizar impactos ambientais.",
+                @"A carne suína é obtida da criação de porcos, praticada tanto em sistemas intensivos quanto em produções familiares, sendo bastante utilizada nas regiões Centro-Oeste e Sul do Brasil. Na bioeconomia, ela se destaca pela alta produtividade e eficiência na conversão alimentar, gerando subprodutos valiosos para ração animal e outras indústrias. Seus benefícios incluem o fornecimento de proteína de alta qualidade a um custo acessível, embora a sustentabilidade dependa de práticas de manejo responsáveis para minimizar impactos ambientais.",
                 @"Bacon
 Presunto
 Linguiça
@@ -371,7 +371,7 @@ Papelão Reciclado"),
 Isolamento Térmico e Acústico
 Artesanato e Cestaria"),
             new Row(59, "PapelAntimicrobiano", @"Papel Antimicrobiano", 3, ProductCategory.PapelECelulose,
-                @"O papel antimicrobiano é um tipo de papel tratado com substâncias que inibem o crescimento de microrganismos, sendo utilizado em embalagens de alimentos, produtos hospitalares e higiene. Ele é produzido a partir de celulose combinada com agentes antimicrobianos naturais ou sintéticos. No Brasil, é amplamente utilizado na indústria alimentícia e na área da saúde, contribuindo para a conservação de produtos e redução de contaminações, promovendo segurança e sustentabilidade.",
+                @"O papel antimicrobiano é um tipo de papel tratado com substâncias que inibem o crescimento de microrganismos, sendo utilizado em embalagens de alimentos, produtos hospitalares e de higiene. Ele é produzido a partir de celulose combinada com agentes antimicrobianos naturais ou sintéticos. No Brasil, é amplamente utilizado na indústria alimentícia e na área da saúde, contribuindo para a conservação de produtos e redução de contaminações, promovendo segurança e sustentabilidade.",
                 @"Filtros Antimicrobianos
 Embalagens
 Guardanapos e Toalhas Descartáveis"),
@@ -391,7 +391,7 @@ Potes Biodegradáveis"),
 Celulose e Papel
 Madeira Serrada
 Carvão Vegetal"),
-            new Row(63, "VacinaContraRubeola", @"Vacina contra rubéola", 3, ProductCategory.FarmaceuticosESaude,
+            new Row(63, "VacinaContraRubeola", @"Vacina contra Rubéola", 3, ProductCategory.FarmaceuticosESaude,
                 @"A vacina contra a rubéola é produzida a partir do vírus atenuado e faz parte da vacina tríplice viral (sarampo, caxumba e rubéola). Está disponível no SUS e é amplamente utilizada em todo o Brasil, especialmente em campanhas nacionais de imunização. Sua importância na bioeconomia está na prevenção de surtos, reduzindo custos com tratamentos médicos e impactos na produtividade, além de contribuir para a erradicação da doença, promovendo saúde pública sustentável.",
                 @"Vacina Tetra Viral
 Kits de Diagnóstico para Rubéola
@@ -419,8 +419,8 @@ Anticorpos Monoclonais"),
 Cartões de Visita Digitais
 Etiquetas Digitais de Preço
 Painéis Informativos"),
-            new Row(68, "MadeiraPinus", @"Madeira Pinus", 4, ProductCategory.PapelECelulose,
-                @"A madeira de pinus vem de árvores do gênero Pinus, cultivadas principalmente no Sul e Sudeste do Brasil devido ao clima favorável. É obtida por reflorestamento e amplamente usada na construção civil, móveis e papel. Na bioeconomia, sua rápida renovação e cultivo sustentável reduzem o impacto ambiental, além de ser leve, versátil e de baixo custo.",
+            new Row(68, "MadeiraPinus", @"Madeira de Pinus", 4, ProductCategory.PapelECelulose,
+                @"A madeira de pinus vem de árvores do gênero Pinus, cultivadas principalmente no Sul e Sudeste do Brasil devido ao clima favorável. É obtida por reflorestamento e amplamente usada na fabricação de móveis e de papel. Na bioeconomia, sua rápida renovação e cultivo sustentável reduzem o impacto ambiental, além de a madeira ser leve, versátil e de baixo custo.",
                 @"Óleo Essencial de Pinus
 Serragem
 Briquetes de Madeira"),
@@ -446,18 +446,18 @@ Sabão Multiuso Líquido"),
 Fibra Sintética Reutilizável
 Resíduos têxteis"),
             new Row(73, "CamuCamu", @"Camu-camu", 5, ProductCategory.AlimentosEBebidas,
-                @"O Camu-camu é um fruto amazônico rico em vitamina C, obtido de arbustos nativos de áreas alagadas. É cultivado principalmente no Amazonas, Acre e Pará, sendo bastante utilizado na indústria alimentícia, cosmética e farmacêutica. Sua importância na bioeconomia está no alto valor nutricional e comercial, gerando renda para comunidades ribeirinhas e promovendo a conservação da floresta. Além de fortalecer a imunidade, seu cultivo sustentável evita o desmatamento e protege ecossistemas aquáticos.",
+                @"O camu-camu é um fruto amazônico rico em vitamina C, obtido de arbustos nativos de áreas alagadas. É cultivado principalmente no Amazonas, Acre e Pará, sendo bastante utilizado na indústria alimentícia, cosmética e farmacêutica. Sua importância na bioeconomia está no alto valor nutricional e comercial, gerando renda para comunidades ribeirinhas e promovendo a conservação da floresta. Além de fortalecer a imunidade, seu cultivo sustentável evita o desmatamento e protege ecossistemas aquáticos.",
                 @"Óleo de Camu-camu
 Polpa Congelada
 Extrato em Pó
 Cápsulas de Camu-camu"),
             new Row(74, "GengibreMangarataia", @"Gengibre Mangarataia", 4, ProductCategory.AlimentosEBebidas,
-                @"O Gengibre Mangarataia é uma raiz cultivada a partir de rizomas, principalmente em regiões de clima quente e úmido, como o Nordeste e o Sudeste do Brasil. É amplamente utilizado na culinária, na medicina natural e na indústria de bebidas e cosméticos. Na bioeconomia, tem grande importância por ser um produto de alto valor agregado, sustentável e com diversas aplicações industriais. Seus benefícios incluem propriedades anti-inflamatórias, digestivas e antioxidantes, além de impulsionar a agricultura familiar e a exportação de produtos naturais.",
+                @"O gengibre mangarataia é uma raiz cultivada a partir de rizomas, principalmente em regiões de clima quente e úmido, como o Nordeste e o Sudeste do Brasil. É amplamente utilizado na culinária, na medicina natural e na indústria de bebidas e cosméticos. Na bioeconomia, tem grande importância por ser um produto de alto valor agregado, sustentável e com diversas aplicações industriais. Seus benefícios incluem propriedades anti-inflamatórias, digestivas e antioxidantes, além de impulsionar a agricultura familiar e a exportação de produtos naturais.",
                 @"Chá de Gengibre
 Farinha de Gengibre
 Gengibre Cristalizado"),
             new Row(75, "Buriti", @"Buriti", 5, ProductCategory.AlimentosEBebidas,
-                @"O buriti é uma palmeira nativa da região Centro-Oeste e Norte do Brasil, especialmente em áreas de cerrado e florestas. Seu fruto é bastante utilizado para a produção de óleos, sucos e polpas, enquanto suas fibras podem ser usadas para artesanato. Na bioeconomia, o buriti é importante por ser uma planta de baixo impacto ambiental e altamente aproveitável, promovendo a sustentabilidade das comunidades locais. Seus benefícios incluem propriedades antioxidantes, anti-inflamatórias e nutricionais, além de ser uma fonte de renda para agricultores e artesãos.",
+                @"O buriti é uma palmeira nativa das regiões Centro-Oeste e Norte do Brasil, especialmente em áreas de cerrado e florestas. Seu fruto é bastante utilizado para a produção de óleos, sucos e polpas, enquanto suas fibras podem ser usadas para artesanato. Na bioeconomia, o buriti é importante por ser uma planta de baixo impacto ambiental e altamente aproveitável, promovendo a sustentabilidade das comunidades locais. Seus benefícios incluem propriedades antioxidantes, anti-inflamatórias e nutricionais, além de ser uma fonte de renda para agricultores e artesãos.",
                 @"Polpa de Buriti
 Óleo de Buriti
 Semente de Buriti

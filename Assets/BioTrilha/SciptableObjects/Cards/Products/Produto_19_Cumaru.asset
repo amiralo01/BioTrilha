@@ -20,8 +20,8 @@ MonoBehaviour:
   backSprite: {fileID: 21300000, guid: c42a36117663c6449b49741d818552ae, type: 3}
   descriptionText: "O cumaru, tamb\xE9m chamado de \"fava tonka\", \xE9 uma semente
     extra\xEDda de \xE1rvores nativas da Amaz\xF4nia. Amplamente encontrado no Par\xE1
-    e Amazonas, \xE9 utilizado nas ind\xFAstrias de cosm\xE9ticos e perfumaria devido
-    ao seu aroma intenso. Na bioeconomia, \xE9 valorizado pela explora\xE7\xE3o sustent\xE1vel
-    e pelo potencial de promover pr\xE1ticas agroflorestais, beneficiando comunidades
-    locais."
+    e no Amazonas, \xE9 utilizado nas ind\xFAstrias de cosm\xE9ticos e perfumaria
+    devido ao seu aroma intenso. Na bioeconomia, \xE9 valorizado pela explora\xE7\xE3o
+    sustent\xE1vel e pelo potencial de promover pr\xE1ticas agroflorestais, beneficiando
+    comunidades locais."
   subproductsText: "Extrato arom\xE1tico\nSabonetes\nIncensos"

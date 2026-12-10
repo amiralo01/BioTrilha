@@ -18,8 +18,8 @@ MonoBehaviour:
   category: 4
   frontSprite: {fileID: 21300000, guid: 46d6daadf1b0c7d4db660d136d4dc711, type: 3}
   backSprite: {fileID: 21300000, guid: 15a1a3050a602204286339abf3297f9d, type: 3}
-  descriptionText: "O buriti \xE9 uma palmeira nativa da regi\xE3o Centro-Oeste e
-    Norte do Brasil, especialmente em \xE1reas de cerrado e florestas. Seu fruto
+  descriptionText: "O buriti \xE9 uma palmeira nativa das regi\xF5es Centro-Oeste
+    e Norte do Brasil, especialmente em \xE1reas de cerrado e florestas. Seu fruto
     \xE9 bastante utilizado para a produ\xE7\xE3o de \xF3leos, sucos e polpas, enquanto
     suas fibras podem ser usadas para artesanato. Na bioeconomia, o buriti \xE9 importante
     por ser uma planta de baixo impacto ambiental e altamente aproveit\xE1vel, promovendo
